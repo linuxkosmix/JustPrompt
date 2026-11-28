@@ -1,6 +1,9 @@
 # JustPrompt
 Oh my Zsh theme. Just a prompt and nothing else.
 
+<img width="473" height="257" alt="изображение" src="https://github.com/user-attachments/assets/bba8655b-c973-4951-8c85-77e3fbd80a89" />
+<img width="105" height="28" alt="изображение" src="https://github.com/user-attachments/assets/d9888e49-34d3-4bc9-b559-4c73a0255ff8" />
+
 
 ## HOW TO INSTALL
 
